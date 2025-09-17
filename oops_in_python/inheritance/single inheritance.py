@@ -1,5 +1,4 @@
-
-                   #single Inheritance Practice
+ #single Inheritance Practice
                      
 class A:            #parent class
     num1 = int(input("Enter First Number:"))
